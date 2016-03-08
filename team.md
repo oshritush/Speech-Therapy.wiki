@@ -11,6 +11,8 @@
  [Team Page](../../wiki/team)
 (https://www.google.co.il/search?q=image&espv=2&biw=1366&bih=667&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjn77GJz7HLAhVD8RQKHdJdATgQsAQIKg#tbm=isch&q=team&imgrc=2XM2fkMl6L5FlM%3A)
 
+(http://www.kaleidoscopeconsulting.com.au/wp-content/themes/kaledoscope/images/Team%20Building.jpg)
+
 ## Team Diversity
 We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
 
