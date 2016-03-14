@@ -24,11 +24,7 @@ Our client is a speech therapist - Noa Goldberg
 
 ## Team Values
 
-1. Oshrit
-2. Gity
-3. Sari
-4. Efrat
-5. Goldy
+We are going to communicate through the Skype.
 
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
