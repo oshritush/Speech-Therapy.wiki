@@ -17,6 +17,7 @@ We are 5 girls who work on this project. Three of us are married while two of us
 
 
 ## Client
+Our client is a speech therapist. 
 
 ### Other stakeholders in the project
 - Course team
