@@ -1,11 +1,11 @@
 # Team Page
 
 ## Team Members
-- [torvalds](https://github.com/torvalds) Linus Torvalds
-- [douglascrockford Douglas](https://github.com/douglascrockford) Crockford
-- [jeresig](https://github.com/jeresig) John Resig
-- [schacon](https://github.com/schacon) Scott Chacon
-- [jlord](https://github.com/jlord) Jessica Lord<sup>1</sup>
+- [torvalds](https://github.com/oshritush) Oshrit
+- [douglascrockford Douglas](https://github.com/sashm) Sari
+- [jeresig](https://github.com/jeresig) Gity
+- [schacon](https://github.com/goldyl) Goldy
+- [jlord](https://github.com/jlord) Efrat <sup>1</sup>
 
 
 ### [Team Page](../../wiki/team)
