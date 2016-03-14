@@ -24,9 +24,11 @@ Our client is a speech therapist.
 
 ## Team Values
 
-0. A
-0. B
-0. C
+1. Oshrit
+2. Gity
+3. Sari
+4. Efrat
+5. Goldy
 
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
