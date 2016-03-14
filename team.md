@@ -1,10 +1,10 @@
 # Team Page
 
 ## Team Members
-- [torvalds](https://github.com/oshritush) Oshrit
-- [douglascrockford Douglas](https://github.com/sashm) Sari
+- [oshritush](https://github.com/oshritush) Oshrit
+- [sashm](https://github.com/sashm) Sari
 - [jeresig](https://github.com/jeresig) Gity
-- [schacon](https://github.com/goldyl) Goldy
+- [goldyl](https://github.com/goldyl) Goldy
 - [jlord](https://github.com/jlord) Efrat <sup>1</sup>
 
 
