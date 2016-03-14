@@ -5,6 +5,7 @@
 - [sashm](https://github.com/sashm) Sari
 - [giti](https://github.com/giti) Giti
 - [goldyl](https://github.com/goldyl) Goldy
+- [sharaak](https://github.com/sharaak) Sara
 - [efratwex](https://github.com/efratwex) Efrat <sup>1</sup>
 
 
