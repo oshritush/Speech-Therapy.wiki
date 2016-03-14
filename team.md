@@ -5,7 +5,7 @@
 - [sashm](https://github.com/sashm) Sari
 - [giti](https://github.com/giti) Giti
 - [goldyl](https://github.com/goldyl) Goldy
-- [jlord](https://github.com/jlord) Efrat <sup>1</sup>
+- [efratwex](https://github.com/efratwex) Efrat <sup>1</sup>
 
 
 ### [Team Page](../../wiki/team)
