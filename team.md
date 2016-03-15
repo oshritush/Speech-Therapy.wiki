@@ -14,7 +14,7 @@
 (http://www.kaleidoscopeconsulting.com.au/wp-content/themes/kaledoscope/images/Team%20Building.jpg)
 
 ## Team Diversity
-We are 5 girls who work on this project. Three of us are married while two of us aren't. All of us live in Jerusalem except one who lives in Bnei Brak. Three of us work while 2 doesn't.
+We are 6 girls who work on this project. Four of us are married while two of us aren't. All of us live in Jerusalem except one who lives in Bnei Brak. Three of us work while 3 doesn't.
 
 
 ## Client
