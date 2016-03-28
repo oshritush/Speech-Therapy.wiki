@@ -15,7 +15,7 @@ a. Preparation for the realization of our software.
 
 b. Help us to split the tasks of the implementation between team members.
 
-c. Checking correctness of software design.* 
+c. Checking correctness of software design.
 
 ### Main Product Features
 
