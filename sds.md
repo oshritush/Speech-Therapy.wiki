@@ -25,6 +25,7 @@ This document purpose is to design the implementation of "Speech Therapy" in ter
 ## UML Diagrams
 
 ### Deployment Diagrams
+![](https://github.com/oshritush/Speech-Therapy/blob/master/Deployment.png)
 
 ### CRC Cards & Class Diagrams
 
