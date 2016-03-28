@@ -3,11 +3,11 @@
 ## Document Goals
 This document purpose is to design the implementation of "Speech Therapy" in terms of architecture and data storage.
 
-According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.
+* According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.
 
-* On this page we'll describe the structure of the project, the classes and the "basic" pages of the system itself (Employee page, Manager page, Schedule build).
+* On this page we'll describe the structure of the project, the classes and the "basic" pages of the system itself (Employee(Speech Therapist) page, Manager page).
 
-On the class diagram we'll describe the classes and the connection between them.
+* On the class diagram we'll describe the classes and the connection between them.
 
 The main goals of these design pages are:
 
