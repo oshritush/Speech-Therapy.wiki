@@ -1,7 +1,8 @@
 # SDS - Software Design Specification
+The SDS document is the guideline for the implementation of our product. This document will serve us during the process of implementing software solutions to the up-coming problems in this software project.
 
 ## Document Goals
-This document purpose is to design the implementation of "Speech Therapy" in terms of architecture and data storage.
+
 
 * According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.
 
@@ -18,6 +19,8 @@ b. Help us to split the tasks of the implementation between team members.
 c. Checking correctness of software design.
 
 ### Main Product Features
+This document purpose is to design the implementation of "Speech Therapy" in terms of architecture and data storage.
+
 
 ## UML Diagrams
 
