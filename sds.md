@@ -3,6 +3,20 @@
 ## Document Goals
 This document purpose is to design the implementation of "Speech Therapy" in terms of architecture and data storage.
 
+According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.
+
+* On this page we'll describe the structure of the project, the classes and the "basic" pages of the system itself (Employee page, Manager page, Schedule build).
+
+On the class diagram we'll describe the classes and the connection between them.
+
+The main goals of these design pages are:
+
+a. Preparation for the realization of our software.
+
+b. Help us to split the tasks of the implementation between team members.
+
+c. Checking correctness of software design.* 
+
 ### Main Product Features
 
 ## UML Diagrams
