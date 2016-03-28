@@ -1,6 +1,7 @@
 # SDS - Software Design Specification
 
 ## Document Goals
+This document purpose is to design the implementation of "Speech Therapy" in terms of architecture and data storage.
 
 ### Main Product Features
 
@@ -36,3 +37,4 @@
 ### Non-functional Requirements
 
 ### Initial Test Plan (optional)
+We check ourselves by putting a name in the database and then check the login page.
