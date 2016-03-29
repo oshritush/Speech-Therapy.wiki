@@ -1,1 +1,1 @@
-(currently empty)
+This page will describe the fanction of the site.
