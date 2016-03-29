@@ -37,6 +37,7 @@ This document purpose is to design the implementation of "Speech Therapy" in ter
 
 ### Behaviour : Sequence and/or State Diagrams
 
+![](https://github.com/oshritush/Speech-Therapy/blob/master/sequence%20Diagram.png)
 ### Persistence
 
 ### Non-functional Requirements
