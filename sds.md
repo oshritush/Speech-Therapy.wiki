@@ -30,6 +30,9 @@ This document purpose is to design the implementation of "Speech Therapy" in ter
 ### CRC Cards & Class Diagrams
 
 ![](https://github.com/oshritush/Speech-Therapy/blob/master/CRC%20%26%26%20Diagram.png)
+
+![](https://github.com/oshritush/Speech-Therapy/blob/master/Class%20Diagram.png)
+
 ### Behaviour : Sequence and/or State Diagrams
 
 ### Persistence
