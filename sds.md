@@ -38,6 +38,10 @@ This document purpose is to design the implementation of "Speech Therapy" in ter
 ### Behaviour : Sequence and/or State Diagrams
 
 ![](https://github.com/oshritush/Speech-Therapy/blob/master/sequence%20Diagram.png)
+
+The client (Speech Therapist or manager) enter to the site.
+he must login. His name and password will be checked with database.
+
 ### Persistence
 
 ### Non-functional Requirements
