@@ -27,9 +27,11 @@ This document purpose is to design the implementation of "Speech Therapy" in ter
 ### Deployment Diagrams
 ![](https://github.com/oshritush/Speech-Therapy/blob/master/Deployment.png)
 
-### CRC Cards & Class Diagrams
-
+### CRC Cards 
 ![](https://github.com/oshritush/Speech-Therapy/blob/master/CRC%20%26%26%20Diagram.png)
+
+### Class Diagrams
+
 
 ![](https://github.com/oshritush/Speech-Therapy/blob/master/Class%20Diagram.png)
 
