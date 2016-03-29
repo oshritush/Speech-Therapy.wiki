@@ -54,6 +54,8 @@ We check for a good database which will serve us in a best way:
 * The Sign-up\Login system will provide a layer of protections to users' sensitive information.
 
 ### Initial Test Plan
+* Add login
+* After saving report, the report will be send to the DB.
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
