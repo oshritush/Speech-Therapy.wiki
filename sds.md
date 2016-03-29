@@ -39,8 +39,6 @@ This document purpose is to design the implementation of "Speech Therapy" in ter
 
 ![](https://github.com/oshritush/Speech-Therapy/blob/master/sequence%20Diagram.png)
 
-The client (Speech Therapist or manager) enter to the site.
-he must login. His name and password will be checked with database.
 
 ### Persistence
 
@@ -66,13 +64,17 @@ We check for a good database which will serve us in a best way:
 
 ### Deployment Diagrams
 
+We must in this app browser to login. we divide the server to web application and database. 
+All login check un the database.
+
 ### CRC Cards & Class Diagrams
+
+We have some fanction that component all the site.
 
 ### Behaviour : Sequence and/or State Diagrams
 
-### Persistence
-
-### Non-functional Requirements
+The client (Speech Therapist or manager) enter to the site.
+he must login. His name and password will be checked with database.
 
 ### Initial Test Plan (optional)
 We check ourselves by putting a name in the database and then check the login page.
