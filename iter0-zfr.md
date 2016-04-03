@@ -1,0 +1,1 @@
+![](https://github.com/oshritush/Speech-Therapy/blob/master/use%20case.png)
