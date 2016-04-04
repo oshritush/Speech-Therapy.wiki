@@ -1,1 +1,2 @@
-///
+###  Iteration 1 planning:
+In the first iteration we will focus on two basic parts of our project: prototype and databases. For the prototype we will create the outer graphical interface which will allows the customer to get an initial impression of the product. The interface will include general data, access and directions. The continued work will be influenced by the customer feedback. The databases which will be built in this iteration are the basic and the essential ones for the next iterations: customers, speech therapists.
