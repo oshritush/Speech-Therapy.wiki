@@ -1,9 +1,9 @@
 ###  Iteration 1 goals:
-Because this iteration is the first out of 4 iterations we want to give impression and "taste" how the project will be designed, built and used, so our goals are:
-* Having the minimal parts of our project: main pages and 3 basic tables in the database.
+This is our first iteration, therefore we want to give impression and "taste" how the project will be designed, built and used, so in this iteration our goals are:
 * Creating the outer graphical interface which will allows the customer to get an initial impression of the product.
-* Showing how a logged-in client will be able to see the lessons which he has registered already.
-* Enabling a logged-in client to delete lessons which he has registered to them. 
+* Showing how a logged-in manager will be able to inter the system and also the speech therapist.
+* Giving the manager the option to insert a new speech therapist.
+* Enabling a client to contact with the institute.
 * Setting the structure of the whole project. 
 
 ###Information about the tasks:
