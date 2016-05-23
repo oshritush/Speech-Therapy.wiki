@@ -31,7 +31,7 @@ optional tests on the main tasks of this iteration:<br>
 
 
 ###screenshot of the huboard in the end of this iteration
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/screensot%20after%201.png)
+![screenshot after](https://github.com/oshritush/Speech-Therapy/blob/master/schedule.png)
 
 ###conclusion of the iteration:
 As we can see in the screenshot above, all the tasks of iteration 1 were done, include the submition task which is circled with red and was assigned to Hadar (to check it)
