@@ -35,6 +35,9 @@ optional tests on the main tasks of this iteration:<br>
 
 ###conclusion of the iteration:
 
+
+There is still the risk that we won't manage to accomplish the project till the end of the semester (which is really very close...) so all the team must be responsible and care about our project: checking mails twice a day (at least), doing their tasks from the huboard not in the last moment...
+
 ###Meeting and discussion summary, feedback of the customer:
 
 ###  Iteration 2 planning:
