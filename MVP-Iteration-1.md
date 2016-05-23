@@ -7,9 +7,9 @@ Because this iteration is the first out of 4 iterations we want to give impressi
 * Setting the structure of the whole project. 
 
 ###Information about the tasks:
-[Huboard](https://huboard.com/relimo/JumpAPP#/)<br>
-[Issues](https://github.com/relimo/JumpAPP/issues)<br>
-[Our gitter](https://gitter.im/elishla/jump)<br>
+[Huboard](https://huboard.com/oshritush/Speech-Therapy/)<br>
+[Issues](https://github.com/oshritush/Speech-Therapy/issues)<br>
+[Our gitter](https://gitter.im/oshritush/SpeechTherapy)<br>
 
 ###Testing
 optional tests on the main tasks of this iteration:<br> 
