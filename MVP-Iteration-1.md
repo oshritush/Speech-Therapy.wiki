@@ -1,10 +1,7 @@
 ###  Iteration 1 goals:
 This is our first iteration, therefore we want to give impression and "taste" how the project will be designed, built and used, so in this iteration our goals are:
-* Creating the outer graphical interface which will allows the customer to get an initial impression of the product.
-* Showing how a logged-in manager will be able to inter the system and also the speech therapist.
-* Giving the manager the option to insert a new speech therapist.
-* Enabling a client to contact with the institute.
-* Setting the structure of the whole project. 
+* First, we do the report page which the speech therapist fill.
+
 
 ###Information about the tasks:
 [Huboard](https://huboard.com/oshritush/Speech-Therapy/)<br>
