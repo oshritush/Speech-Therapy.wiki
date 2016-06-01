@@ -1,6 +1,9 @@
 ###  Iteration 1 goals:
 This is our first iteration, therefore we want to give impression and "taste" how the project will be designed, built and used, so in this iteration our goals are:
-* First, we do the report page which the speech therapist fill.
+* Firstly, we did the report page which the speech therapist fill.
+* Secondely, we did the about page which the eveyone can know about the clinic.
+* Thirdly, we made the home page.
+* Finaly, we did the server and connected with the azure.
 
 
 ###Information about the tasks:
