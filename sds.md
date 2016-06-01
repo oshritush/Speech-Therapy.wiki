@@ -25,19 +25,19 @@ This document purpose is to design the implementation of "Speech Therapy" in ter
 ## UML Diagrams
 
 ### Deployment Diagrams
-![](https://github.com/oshritush/Speech-Therapy/blob/master/Deployment.png)
+![](https://github.com/oshritush/Speech-Therapy/blob/master/img/Deployment.png)
 
 ### CRC Cards 
-![](https://github.com/oshritush/Speech-Therapy/blob/master/CRC%20%26%26%20Diagram.png)
+![](https://github.com/oshritush/Speech-Therapy/blob/master/img/CRC%20%26%26%20Diagram.png)
 
 ### Class Diagrams
 
 
-![](https://github.com/oshritush/Speech-Therapy/blob/master/Class%20Diagram.png)
+![](https://github.com/oshritush/Speech-Therapy/blob/master/img/Class%20Diagram.png)
 
 ### Behaviour : Sequence and/or State Diagrams
 
-![](https://github.com/oshritush/Speech-Therapy/blob/master/sequence%20Diagram.png)
+![](https://github.com/oshritush/Speech-Therapy/blob/master/img/sequence%20Diagram.png)
 
 
 ### Persistence
