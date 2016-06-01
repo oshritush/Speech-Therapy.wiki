@@ -19,15 +19,17 @@ optional tests on the main tasks of this iteration:<br>
 2.<br> 
 **test:** press in nav bar on "כניסה" <br> 
 **expected result:** the page "כניסה" will be shown<br> 
-3.<br> 
-**test:**fill in existing user name and password (there is a need to see the table "speech therapist" if it really exists)<br> 
-**expected result:** the page "speech therapist" will be shown with the speech therapist's data (name,option to add a patient and an option to see the data of an exist patient).<br> 
+3.<br>
+**test:** press in nav bar on "צור קשר" <br> 
+**expected result:** the page "צור קשר" will be shown<br> 
 4.<br> 
-**test:**fill in existing user name and password (there is a need to see the table "manager" if it really exists)<br> 
-**expected result:** the page "manager" will be shown with the manager's page.<br>
-5.<br>
-**test:**in the manager's page, press the "add" button which add a new speech therapist.<br> 
-**expected result:** option to add a new speech therapist. <br>
+**test:** press in nav bar on "אודות" <br> 
+**expected result:** the page "אודות" will be shown<br> 
+5.<br> 
+**test:** press in the live application (in the readme page of our project) <br> 
+**expected result:** We will see the website alive <br> 
+
+
 
 
 ###screenshot of the huboard in the end of this iteration
