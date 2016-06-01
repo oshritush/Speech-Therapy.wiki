@@ -29,7 +29,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Architecture
 
-![Deployment Diagram](https://github.com/oshritush/seproject-team-template/blob/master/diagram.jpg)
+![Deployment Diagram](https://github.com/oshritush/seproject-team-template/blob/master/img/diagram.jpg)
 
 
 
