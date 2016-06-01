@@ -46,8 +46,5 @@ We have told her that the pages were not realy complished and she liked it (of c
 
 ###  Iteration 2 planning:
 In next iteration we continue working on the started project: <br>
-**adding more tables:**<br>
-Patients, Speech Therapists<br>
-**creating more function in pages:**<br>
-adding a daily planner
-<br>
+Build the database.
+Build the tables for login.
