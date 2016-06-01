@@ -31,7 +31,7 @@ optional tests on the main tasks of this iteration:<br>
 
 
 ###screenshot of the huboard in the end of this iteration
-![screenshot after](https://github.com/oshritush/Speech-Therapy/blob/master/schedule.png)
+![screenshot after](https://github.com/oshritush/Speech-Therapy/blob/master/img/iteration%201.png)
 
 ###conclusion of the iteration:
 
