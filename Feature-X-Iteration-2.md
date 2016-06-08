@@ -2,7 +2,7 @@
 
 - An Existing user can log in to his account and enter to his home page.
 - A new user can create an account.
-
+- We create an acoount in the mLab (for the database).
 
  ###Information about the tasks:
 [Huboard](https://huboard.com/oshritush/Speech-Therapy/)<br>
@@ -16,13 +16,14 @@ optional tests on the main tasks of this iteration:<br>
 **expected result:** 
 the speech therapy's home page is shown.<br>
 2.<br> 
-**test:** a new speech therapy wants to create an account.<br> 
+**test:** a new speech therapy press the "התחבר" button to create an account.<br> 
 **expected result:** a register page is shwon. <br> 
 3.<br> 
-**test:** <br> 
-**expected result:**
--<br>
-4.<br>
-**test:** pressing on the create user button <br> 
+**test:** pressing on the "הירשם" to create the account. <br> 
 **expected result:** the new client will be added to table clients <br>
+
+4.<br>
+**test:**pressing on the "ביטול" button to cancel the filled details on the register page <br> 
+**expected result:** all the filled details are canceled. <br>
+
 
