@@ -27,3 +27,6 @@ the speech therapy's home page is shown.<br>
 **expected result:** all the filled details are canceled. <br>
 
 
+###conclusion of the iteration:
+We haven't finished yet the tasks of the iteration 2, we did the first of the login function.
+We also create an account in mLab for the database.
