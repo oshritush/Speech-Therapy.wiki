@@ -26,6 +26,8 @@ the speech therapy's home page is shown.<br>
 **test:**pressing on the "ביטול" button to cancel the filled details on the register page <br> 
 **expected result:** all the filled details are canceled. <br>
 
+###screenshot of the huboard in the end of this iteration
+![screenshot after](https://github.com/oshritush/Speech-Therapy/blob/master/img/iteration%202.png)
 
 ###conclusion of the iteration:
 We haven't finished yet the tasks of the iteration 2, we did the first of the login function.
