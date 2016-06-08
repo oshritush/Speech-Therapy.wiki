@@ -9,3 +9,20 @@
 [Issues](https://github.com/oshritush/Speech-Therapy/issues)<br>
 [Our gitter](https://gitter.im/oshritush/SpeechTherapy)<br>
 
+###Testing
+optional tests on the main tasks of this iteration:<br>
+1.<br> 
+**test:** an existing speech therapy login to his account (by pressing to the login button) <br> 
+**expected result:** 
+the speech therapy's home page is shown.<br>
+2.<br> 
+**test:** a new speech therapy wants to create an account.<br> 
+**expected result:** a register page is shwon. <br> 
+3.<br> 
+**test:** <br> 
+**expected result:**
+-<br>
+4.<br>
+**test:** pressing on the create user button <br> 
+**expected result:** the new client will be added to table clients <br>
+
