@@ -4,4 +4,8 @@
 - A new user can create an account.
 
 
- 
+ ###Information about the tasks:
+[Huboard](https://huboard.com/oshritush/Speech-Therapy/)<br>
+[Issues](https://github.com/oshritush/Speech-Therapy/issues)<br>
+[Our gitter](https://gitter.im/oshritush/SpeechTherapy)<br>
+
