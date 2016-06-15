@@ -33,6 +33,9 @@ the new patient is added to the database.<br>
 We haven't finished yet the tasks of the iteration 3, we built a table in the database.
 
 
+###Meeting and discussion summary, feedback of the customer:
+We met the client (a speech therapy - Noa Goldberg) and we got a great feedback. 
+
 
 
 
