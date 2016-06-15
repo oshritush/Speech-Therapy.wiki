@@ -29,6 +29,9 @@ the new patient is added to the database.<br>
 
 
 
+###conclusion of the iteration:
+We haven't finished yet the tasks of the iteration 3, we built a table in the database.
+
 
 
 
