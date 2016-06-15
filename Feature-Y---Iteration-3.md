@@ -37,6 +37,11 @@ We haven't finished yet the tasks of the iteration 3, we built a table in the da
 We met the client (a speech therapy - Noa Goldberg) and we got a great feedback. 
 
 
+###  Iteration 3 planning:
+In next iteration we continue working on the project: <br>
+Create a new report.
+Update report.
+Delete report.
 
 
 
