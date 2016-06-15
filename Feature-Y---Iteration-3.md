@@ -24,7 +24,8 @@ the new patient is added to the database.<br>
 **expected result:** the patient is removed from the database.  <br>
 
 
-
+###screenshot of the huboard in the end of this iteration
+![screenshot after](https://github.com/oshritush/Speech-Therapy/blob/master/img/screenshot%20of%20iteration%203.png)
 
 
 
