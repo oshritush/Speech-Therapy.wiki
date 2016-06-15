@@ -1,8 +1,8 @@
 ###  Iteration 3 goals:
 - build the database.
-- A client can add a new patient.
-- A client can update details of a certain patient.
-- A client can delete a certain patient.
+- A speech therapist can add a new patient.
+- A speech therapist can update details of a certain patient.
+- A speech therapist can delete a certain patient.
 
 ###Information about the tasks:
 [Huboard](https://huboard.com/oshritush/Speech-Therapy/)<br>
