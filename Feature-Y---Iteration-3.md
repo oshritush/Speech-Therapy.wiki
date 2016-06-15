@@ -39,9 +39,9 @@ We met the client (a speech therapy - Noa Goldberg) and we got a great feedback.
 
 ###  Iteration 3 planning:
 In next iteration we continue working on the project: <br>
-Create a new report.
-Update report.
-Delete report.
+- Create a new report.<br>
+- Update report.<br>
+- Delete report.<br>
 
 
 
