@@ -1,14 +1,30 @@
 ###  Iteration 3 goals:
 - build the database.
-- A new client can create an account.
-- An existing client can update his details.
-- An existing client can delete his registration.
-
+- A client can add a new patient.
+- A client can update details of a certain patient.
+- A client can delete a certain patient.
 
 ###Information about the tasks:
 [Huboard](https://huboard.com/oshritush/Speech-Therapy/)<br>
 [Issues](https://github.com/oshritush/Speech-Therapy/issues)<br>
 [Our gitter](https://gitter.im/oshritush/SpeechTherapy)<br>
+
+
+###Testing
+optional tests on the main tasks of this iteration:<br>
+1.<br> 
+**test:** an existing speech therapy adds a new patient(by pressing to the add button) <br> 
+**expected result:** 
+the new patient is added to the database.<br>
+2.<br> 
+**test:** an existing speech therapy updates some or all the details of a certain patient (by pressing to the edit button).<br> 
+**expected result:** the details are changed in the database. <br> 
+3.<br> 
+**test:** an existing speech therapy wants to delete a patient from the database (by pressing to the remove button). <br> 
+**expected result:** the patient is removed from the database.  <br>
+
+
+
 
 
 
