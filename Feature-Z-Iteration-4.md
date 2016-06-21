@@ -28,3 +28,5 @@ the report page is shown.<br>
 ###conclusion of the iteration:
 We are still working on this iteration, but we hope to finish the work as soon as possible.
 
+###Meeting and discussion summary, feedback of the customer:
+We showed to the client our website and she was very happy about our progress. We have told her that we will make efforts to finish the project on Thursday.
