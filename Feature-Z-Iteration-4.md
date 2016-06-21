@@ -8,3 +8,16 @@
 [Huboard](https://huboard.com/oshritush/Speech-Therapy/)<br>
 [Issues](https://github.com/oshritush/Speech-Therapy/issues)<br>
 [Our gitter](https://gitter.im/oshritush/SpeechTherapy)<br>
+
+###Testing
+optional tests on the main tasks of this iteration:<br>
+1.<br> 
+**test:** an existing speech therapy adds patient's report(by pressing to the addDocument button) <br> 
+**expected result:** 
+the report page is shown.<br>
+2.<br> 
+**test:** an existing speech therapy updates some or all the details of a certain patient's report (by pressing to the edit button).<br> 
+**expected result:** the details are changed in the database and we can see the changes on the report page.<br> 
+3.<br> 
+**test:** an existing speech therapy wants to delete a patient's report (by pressing to the remove button). <br> 
+**expected result:** the patient's is removed from the database and we can't see it on the page. <br>
