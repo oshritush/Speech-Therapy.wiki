@@ -25,3 +25,6 @@ the report page is shown.<br>
 ###screenshot of the huboard in the end of this iteration
 ![screenshot after](https://github.com/oshritush/Speech-Therapy/blob/master/img/iteration%204-%20screenshot.jpg)
 
+###conclusion of the iteration:
+We are still working on this iteration, but we hope to finish the work as soon as possible.
+
