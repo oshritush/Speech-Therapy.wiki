@@ -21,3 +21,7 @@ the report page is shown.<br>
 3.<br> 
 **test:** an existing speech therapy wants to delete a patient's report (by pressing to the remove button). <br> 
 **expected result:** the patient's is removed from the database and we can't see it on the page. <br>
+
+###screenshot of the huboard in the end of this iteration
+![screenshot after](https://github.com/oshritush/Speech-Therapy/blob/master/img/iteration%204-%20screenshot.jpg)
+
